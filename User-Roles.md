@@ -13,10 +13,10 @@ The Covid-19 Case management Project is intended will mainly have three types of
 * View all users and Change account details of any user.
 2. HEALTH_OFFICIAL: a health official user can be any user of the system from the Rapid response team (RRT) or outside the RRT dedicated for the Covid-19. These users can:
 * List all rumors reported by normal users, then investigate the rumor (By clinical evaluation...)
-* If the subject of the rumor is found to be tested positive, Send the suspected subject to Isolation list(quarantine).
+* If the subject of the rumor is found to be tested positive, When sending the suspected subject to Isolation list(quarantine), update the status of the rumor to 'IN_ISOLATION'.
 * If found to be tested negative, send the subject user to home isolation, then follow up user for 14 days, by asking him/her questions from questionnaire, and Updating follow up info.
 * If a user is found positive, Register the PUI as a case.
 * Change password , or any account details of their own.
 3. NORMAL_USER: a normal user can see all information related to corona virus daily statistics like
-* Total number of Corona virus cases in ethiopia.
-* 
+* Total number of Corona virus cases in Ethiopia.
+* New cases, Total deaths, New deaths, Active cases, Serious/Critical Cases and Recovered patients for Each day starting from the first confirmed Covid-19 case.
