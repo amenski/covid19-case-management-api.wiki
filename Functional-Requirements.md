@@ -10,3 +10,4 @@ Functional requirements
 9. Register/remove a health facility dedicated for the corona virus.
 10. Send a passenger to screening list of symptoms are shown.
 11. Receive a screened passenger(then register as a case or send to isolation for 14 days after clinical evaluation).
+12. Auto update the daily statistics of cases.
