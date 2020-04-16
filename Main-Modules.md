@@ -7,5 +7,4 @@ Main Modules
               - Manage Hospitilized / ICU patients
 3. Rumor reporting and Investigation
 4. Health Facilities Management
-5. Questionnaire management 
-6. 
+5. Questionnaire management
